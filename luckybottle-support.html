@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lucky Bottle! — Support</title>
+<style>
+  :root {
+    --fg: #1d1d1f; --muted: #6e6e73; --accent: #2f80ed; --bg: #ffffff; --line: #e6e6ea;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.75; font-size: 16px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { text-align: center; margin-bottom: 12px; }
+  header h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: .3px; }
+  header .sub { color: var(--muted); font-size: 14px; }
+  .toggle {
+    display: flex; justify-content: center; gap: 0; margin: 16px 0 8px;
+    border: 1px solid var(--line); border-radius: 999px; overflow: hidden;
+    width: max-content; margin-left: auto; margin-right: auto;
+  }
+  .toggle button {
+    appearance: none; border: 0; background: transparent; cursor: pointer;
+    padding: 8px 22px; font-size: 15px; color: var(--muted); transition: .2s;
+  }
+  .toggle button.active { background: var(--accent); color: #fff; }
+  .lang { display: none; } .lang.show { display: block; }
+  h2 { font-size: 19px; margin: 28px 0 10px; }
+  p { margin: 10px 0; }
+  ul { margin: 10px 0; padding-left: 22px; } li { margin: 6px 0; }
+  .faq { border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 14px 0; }
+  .faq .q { font-weight: 600; margin-bottom: 6px; }
+  .contact {
+    background: #f6f8fc; border-left: 4px solid var(--accent);
+    padding: 14px 18px; border-radius: 10px; margin: 18px 0;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px; text-align: center; }
+  @media (max-width: 480px) { body { font-size: 15px; } header h1 { font-size: 22px; }
+    .wrap { padding: 24px 16px 48px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Lucky Bottle! — Support</h1>
+    <div class="sub">Support / 支持与帮助</div>
+  </header>
+
+  <div class="toggle" role="tablist" aria-label="Language">
+    <button id="btn-zh" onclick="setLang('zh')">中文</button>
+    <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ============ 中文 ============ -->
+  <section id="lang-zh" class="lang">
+    <p>欢迎来到《Lucky Bottle!》支持中心！如果你在游戏中遇到问题，下面的常见问题或许能帮到你。</p>
+
+    <h2>常见问题</h2>
+
+    <div class="faq"><div class="q">怎么玩？</div>
+      <p>翻转瓶子积累金币，用金币购买瓶盖、解锁瓶子与天赋，逐步提升收益。点击瓶子即可翻转，操作简单。</p></div>
+
+    <div class="faq"><div class="q">可以离线玩吗？</div>
+      <p>可以。游戏本体完全离线运行，无需联网即可游玩与存档。但广告（如激励视频）需要联网才能加载。</p></div>
+
+    <div class="faq"><div class="q">广告是怎么运作的？</div>
+      <p>游戏由第三方广告（Google AdMob）支持运营。观看激励视频可获得游戏内奖励；你也可以选择不观看。相关数据处理见《隐私政策》。</p></div>
+
+    <div class="faq"><div class="q">如何重置进度？</div>
+      <p>进入「设置 → 重置游戏」即可清空本机存档并恢复到初始状态。此操作不可撤销。</p></div>
+
+    <div class="faq"><div class="q">我的进度丢失了？</div>
+      <p>游戏进度仅保存在你设备的本地存储，卸载游戏、清除应用数据或更换设备都会导致进度丢失且无法恢复。我们本身不保存任何进度。</p></div>
+
+    <div class="faq"><div class="q">怎么关闭音效 / 音乐？</div>
+      <p>在游戏「设置」菜单中可分别调节音效与音乐开关。</p></div>
+
+    <div class="faq"><div class="q">游戏卡顿或闪退怎么办？</div>
+      <p>请尝试：完全关闭并重新打开游戏；重启设备；确保安装的是最新版本；检查设备剩余存储空间是否充足。</p></div>
+
+    <h2>联系我们</h2>
+    <div class="contact">
+      <p><strong>邮箱支持：</strong><br><a href="mailto:wlpoker10@gmail.com">wlpoker10@gmail.com</a></p>
+      <p><strong>游戏内反馈：</strong><br>你也可以在游戏「设置」菜单中直接使用反馈功能向我们留言。</p>
+    </div>
+
+    <h2>反馈问题时请附上</h2>
+    <ul>
+      <li>设备型号（如 iPhone 15、iPad Pro）</li>
+      <li>系统版本（如 iOS 17.1）</li>
+      <li>游戏版本号</li>
+      <li>问题描述与复现步骤</li>
+      <li>相关截图或录屏（如有）</li>
+    </ul>
+  </section>
+
+  <!-- ============ English ============ -->
+  <section id="lang-en" class="lang show">
+    <p>Welcome to Lucky Bottle! Support! If you run into any issues while playing, the FAQs below may help.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq"><div class="q">How do I play?</div>
+      <p>Flip bottles to earn coins, then spend coins on caps, new bottles, and talents to boost your income. Tap a bottle to flip it — it's that simple.</p></div>
+
+    <div class="faq"><div class="q">Can I play offline?</div>
+      <p>Yes. The Game itself runs fully offline — you can play and save progress without an internet connection. Ads (e.g. rewarded video) do require a connection to load.</p></div>
+
+    <div class="faq"><div class="q">How do ads work?</div>
+      <p>The Game is supported by third-party advertising (Google AdMob). Watching a rewarded video can grant in-game rewards; you may also choose not to watch. See the Privacy Policy for related data handling.</p></div>
+
+    <div class="faq"><div class="q">How do I reset my progress?</div>
+      <p>Go to Settings → Reset Game to erase your local save and return to the initial state. This action cannot be undone.</p></div>
+
+    <div class="faq"><div class="q">My progress is lost?</div>
+      <p>Progress is stored only in your device's local storage. Uninstalling, clearing app data, or changing devices will erase it permanently and irreversibly. We do not store any progress ourselves.</p></div>
+
+    <div class="faq"><div class="q">How do I turn off sound or music?</div>
+      <p>You can toggle sound and music separately in the game's Settings menu.</p></div>
+
+    <div class="faq"><div class="q">The game lags or crashes. What should I do?</div>
+      <p>Try: fully close and reopen the Game; restart your device; make sure you have the latest version installed; check that your device has enough free storage.</p></div>
+
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <p><strong>Email Support:</strong><br><a href="mailto:wlpoker10@gmail.com">wlpoker10@gmail.com</a></p>
+      <p><strong>In-App Feedback:</strong><br>You can also send us feedback directly from the game's Settings menu.</p>
+    </div>
+
+    <h2>When reporting an issue, please include</h2>
+    <ul>
+      <li>Device model (e.g., iPhone 15, iPad Pro)</li>
+      <li>OS version (e.g., iOS 17.1)</li>
+      <li>Game version number</li>
+      <li>Description and steps to reproduce</li>
+      <li>Screenshots or screen recordings (if any)</li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Lucky Bottle!. All rights reserved.</footer>
+</div>
+
+<script>
+  function setLang(lang) {
+    document.getElementById('lang-zh').classList.toggle('show', lang === 'zh');
+    document.getElementById('lang-en').classList.toggle('show', lang === 'en');
+    document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = (lang === 'zh') ? 'zh-CN' : 'en';
+  }
+  (function () {
+    var nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+    setLang(nav.indexOf('zh') === 0 ? 'zh' : 'en');
+  })();
+</script>
+</body>
+</html>
