@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>异星防线 (Alien Defense) — 技术支持 / Support</title>
+<style>
+  :root{
+    --ink:#dbeef8; --muted:#8faec2; --teal:#0a1522; --accent:#7fe3ff;
+    --line:#1e3a52; --bg:#080c13; --card:#0e1a2a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;}
+  header{background:linear-gradient(135deg,#0a1522,#123854);color:#fff;padding:38px 20px 30px;text-align:center}
+  header h1{margin:0 0 6px;font-size:1.7rem;letter-spacing:.5px}
+  header p{margin:0;opacity:.85;font-size:.95rem}
+  .langbar{margin-top:18px;display:inline-flex;gap:6px;background:rgba(255,255,255,.15);padding:4px;border-radius:999px}
+  .langbar button{border:0;background:transparent;color:#fff;padding:7px 20px;border-radius:999px;cursor:pointer;font-size:.9rem}
+  .langbar button.active{background:#fff;color:var(--teal);font-weight:600}
+  main{max-width:860px;margin:26px auto;padding:0 18px 60px}
+  section.lang{display:none}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-bottom:18px;
+    box-shadow:0 2px 10px rgba(0,0,0,.25)}
+  h2{font-size:1.2rem;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--line);color:var(--accent)}
+  .intro{margin:0;color:var(--muted)}
+  .faq{padding:0;margin:0;list-style:none}
+  .faq li{padding:14px 0;border-bottom:1px dashed var(--line)}
+  .faq li:last-child{border-bottom:0;padding-bottom:0}
+  .faq .q{font-weight:700;color:var(--accent);margin:0 0 5px}
+  .faq .a{margin:0;color:#b7d2e4}
+  a{color:var(--accent)}
+  .contact strong{color:var(--accent)}
+  .checks{padding-left:20px;margin:8px 0 0;color:#b7d2e4}
+  .checks li{margin:4px 0}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+</style>
+</head>
+<body>
+<header>
+  <h1>异星防线 · Alien Defense</h1>
+  <p>技术支持中心 / Support Center</p>
+  <div class="langbar">
+    <button type="button" class="lang-btn active" data-lang="zh" onclick="setLang('zh')">中文</button>
+    <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+  </div>
+</header>
+
+<main>
+<!-- ================= 中文 ================= -->
+<section class="lang" data-lang="zh">
+  <div class="card">
+    <h2>简介</h2>
+    <p class="intro">欢迎来到《异星防线》（星潮来袭）支持中心！如果你在游戏中遇到问题，下面的常见问题或许能帮到你。</p>
+  </div>
+
+  <div class="card">
+    <h2>常见问题</h2>
+    <ul class="faq">
+      <li>
+        <p class="q">怎么玩？</p>
+        <p class="a">选择难度与目标波次后，从随机候选中进行「九选六」确定本局武装掉落池。炮台自动瞄准射击，你负责调度库存武装、释放慢动作与全域轰击，并在每波三选一强化。焰 → 藤 → 潮 → 焰，使用克制武装可造成高额伤害。</p>
+      </li>
+      <li>
+        <p class="q">武装库存怎么用？</p>
+        <p class="a">新拾取的武装从库存顶部加入，最底部是下一发。点击任一武装可将其移到最底部插队，让当前武装耗尽后立刻生效；每座炮台的临时武装相互独立。</p>
+      </li>
+      <li>
+        <p class="q">可以离线玩吗？</p>
+        <p class="a">可以。游戏完全离线运行，无需联网即可游玩与存档，不连接任何服务器。</p>
+      </li>
+      <li>
+        <p class="q">游戏里有广告或内购吗？</p>
+        <p class="a">当前版本未接入任何第三方广告，也没有应用内购买、订阅或虚拟货币。金币与武装均通过游玩产出获得，无需付费。</p>
+      </li>
+      <li>
+        <p class="q">如何重置进度？</p>
+        <p class="a">进入「帮助 → 数据管理 → 清理存档」，4 秒内再次点击确认即可清空本机关卡、金币、成就、排行与日常记录。此操作不可撤销，协议同意记录会保留，请谨慎操作。</p>
+      </li>
+      <li>
+        <p class="q">我的进度丢失了？</p>
+        <p class="a">游戏进度仅保存在你设备的本地存储中，卸载游戏、清除应用数据或更换设备都会导致进度丢失且无法恢复。我们本身不保存任何进度，也无法帮你找回，请谨慎操作。</p>
+      </li>
+      <li>
+        <p class="q">怎么关闭音效 / 音乐 / 震动？</p>
+        <p class="a">在战斗右上角暂停菜单中可分别开关「音效」「音乐」「震动」；切到后台会自动暂停并停止音乐，回到前台后可继续。</p>
+      </li>
+      <li>
+        <p class="q">支持哪些语言？</p>
+        <p class="a">支持简体中文与英文，默认自动跟随系统语言，也可以在「帮助」页手动切换。</p>
+      </li>
+      <li>
+        <p class="q">游戏卡顿或闪退怎么办？</p>
+        <p class="a">请尝试：完全关闭并重新打开游戏；重启设备；确保安装的是最新版本；检查设备剩余存储空间是否充足；关闭后台其他高负载应用。若问题持续，欢迎通过下方方式反馈。</p>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card contact">
+    <h2>联系我们</h2>
+    <p><strong>邮箱支持：</strong><a href="mailto:wlpoker10@gmail.com">wlpoker10@gmail.com</a></p>
+    <p><strong>隐私政策：</strong><a href="alien-defense-privacy-policy.html">查看隐私政策</a></p>
+  </div>
+
+  <div class="card">
+    <h2>反馈问题时请附上</h2>
+    <ul class="checks">
+      <li>设备型号（如 iPhone 15、iPad Pro）</li>
+      <li>系统版本（如 iOS 17.1）</li>
+      <li>游戏版本号</li>
+      <li>问题描述与复现步骤</li>
+      <li>相关截图或录屏（如有）</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= English ================= -->
+<section class="lang" data-lang="en">
+  <div class="card">
+    <h2>Introduction</h2>
+    <p class="intro">Welcome to Alien Defense Support (subtitle: Tide Incoming)! If you run into any issues while playing, the FAQs below may help.</p>
+  </div>
+
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+    <ul class="faq">
+      <li>
+        <p class="q">How do I play?</p>
+        <p class="a">Pick a difficulty and target wave count, then choose 6 of 9 random candidates to set your drop pool for the run. Turrets auto-aim and fire; you manage the gear inventory, slow-motion and full-screen Rage strike, and pick an upgrade every wave. Flame → Vine → Tide → Flame: using a countering element deals heavy bonus damage.</p>
+      </li>
+      <li>
+        <p class="q">How does the gear inventory work?</p>
+        <p class="a">Newly picked-up gear enters at the top of your stock; the bottom item is used next. Tap any item to send it to the bottom and queue it next. Temporary gear is independent for each turret.</p>
+      </li>
+      <li>
+        <p class="q">Can I play offline?</p>
+        <p class="a">Yes. The game runs fully offline — you can play and save progress without an internet connection, and it never connects to any server.</p>
+      </li>
+      <li>
+        <p class="q">Are there ads or in-app purchases?</p>
+        <p class="a">No. The current version has no third-party ads, no in-app purchases, subscriptions or virtual currency. Coins and gear are earned simply by playing.</p>
+      </li>
+      <li>
+        <p class="q">How do I reset my progress?</p>
+        <p class="a">Go to Help → Data → Clear Save and tap again within 4 seconds to confirm. This erases your local stage progress, coins, achievements, ranks and dailies. It cannot be undone; the consent record is kept.</p>
+      </li>
+      <li>
+        <p class="q">My progress is lost?</p>
+        <p class="a">Progress is stored only in your device's local storage. Uninstalling the game, clearing app data, or changing devices will erase it permanently and irreversibly. We do not store any progress ourselves and cannot restore it for you.</p>
+      </li>
+      <li>
+        <p class="q">How do I turn off sound, music or vibration?</p>
+        <p class="a">Use the top-right pause menu to toggle SFX, BGM and Vibrate separately. The game auto-pauses and stops music when sent to the background.</p>
+      </li>
+      <li>
+        <p class="q">Which languages are supported?</p>
+        <p class="a">Simplified Chinese and English. It follows your system language by default, and you can switch manually in the Help tab.</p>
+      </li>
+      <li>
+        <p class="q">The game lags or crashes. What should I do?</p>
+        <p class="a">Try: fully close and reopen the game; restart your device; make sure you have the latest version installed; check that your device has enough free storage; close other heavy background apps. If the problem persists, feel free to contact us below.</p>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card contact">
+    <h2>Contact Us</h2>
+    <p><strong>Email Support:</strong> <a href="mailto:wlpoker10@gmail.com">wlpoker10@gmail.com</a></p>
+    <p><strong>Privacy Policy:</strong> <a href="alien-defense-privacy-policy.html">Read our Privacy Policy</a></p>
+  </div>
+
+  <div class="card">
+    <h2>When reporting an issue, please include</h2>
+    <ul class="checks">
+      <li>Device model (e.g., iPhone 15, iPad Pro)</li>
+      <li>OS version (e.g., iOS 17.1)</li>
+      <li>Game version number</li>
+      <li>Description and steps to reproduce</li>
+      <li>Screenshots or screen recordings (if any)</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>© 异星防线 · Alien Defense</footer>
+
+<script>
+  function setLang(lang){
+    document.querySelectorAll('section.lang').forEach(function(el){
+      el.style.display = (el.getAttribute('data-lang') === lang) ? 'block' : 'none';
+    });
+    document.querySelectorAll('.lang-btn').forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-lang') === lang);
+    });
+    document.documentElement.lang = (lang === 'zh') ? 'zh-CN' : 'en';
+  }
+  setLang(/^zh/i.test(navigator.language || '') ? 'zh' : 'en');
+</script>
+</body>
+</html>
